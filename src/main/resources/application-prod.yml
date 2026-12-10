@@ -1,7 +1,7 @@
 familie:
   ef:
     integrasjoner:
-      scope: ${FAMILIE_INTEGRASJONER_SCOPE}
+      scope: api://prod-gcp.teamfamilie.familie-integrasjoner/.default
     saksbehandling:
       scope: api://prod-gcp.teamfamilie.familie-ef-sak/.default
   pdf:

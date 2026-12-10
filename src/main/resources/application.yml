@@ -79,7 +79,7 @@ familie:
     audience: prod-gcp:teamfamilie:familie-dokument
   ef:
     integrasjoner:
-      url: https://familie-integrasjoner.prod-fss-pub.nais.io/api
+      url: http://familie-integrasjoner/api
     brev:
       url: http://familie-brev
 

@@ -59,11 +59,11 @@ spec:
         - application: familie-brev
         - application: familie-dokument
         - application: familie-ef-sak
+        - application: familie-integrasjoner
         - application: familie-pdf
         - application: logging
           namespace: nais-system
       external:
-        - host: familie-integrasjoner.dev-fss-pub.nais.io
         - host: kafka-schema-registry.nais-q.adeo.no
         - host: teamfamilie-unleash-api.nav.cloud.nais.io
   env:
