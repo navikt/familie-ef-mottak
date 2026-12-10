@@ -12,8 +12,8 @@ familie:
     brev:
       url: http://familie-brev
     integrasjoner:
-      url: https://familie-integrasjoner.dev-fss-pub.nais.io/api
-      scope: api://dev-fss.teamfamilie.familie-integrasjoner/.default
+      url: http://familie-integrasjoner/api
+      scope: api://dev-gcp.teamfamilie.familie-integrasjoner/.default
     saksbehandling:
       scope: api://dev-gcp.teamfamilie.familie-ef-sak/.default
   pdf:
